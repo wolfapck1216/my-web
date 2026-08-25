@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Meeple Roasters - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&amp;family=Work+Sans:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "ink-secondary": "#5B5047",
+                        "surface-dim": "#e5d7d1",
+                        "tertiary": "#2c2921",
+                        "ink-primary": "#2B2420",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#ccc6ba",
+                        "on-tertiary": "#ffffff",
+                        "brass-accent": "#A9884F",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#271900",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#4a463d",
+                        "surface-container": "#f9ebe5",
+                        "primary": "#510f24",
+                        "secondary-container": "#ffd797",
+                        "tertiary-container": "#423f36",
+                        "outline": "#867275",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#362f2b",
+                        "on-secondary-fixed-variant": "#5c420f",
+                        "primary-container": "#6e2639",
+                        "on-primary-fixed": "#3f0116",
+                        "paper-depth": "#E9E0CF",
+                        "line-strong": "rgba(43,36,32,0.16)",
+                        "surface-container-low": "#fff1ea",
+                        "secondary-fixed-dim": "#e7c182",
+                        "surface-variant": "#ede0d9",
+                        "surface-container-high": "#f3e5df",
+                        "inverse-on-surface": "#fceee7",
+                        "on-background": "#211a16",
+                        "on-primary-fixed-variant": "#772d40",
+                        "outline-variant": "#d9c1c4",
+                        "on-secondary": "#ffffff",
+                        "paper-bright": "#F2EBDE",
+                        "error": "#ba1a1a",
+                        "line-subtle": "rgba(43,36,32,0.08)",
+                        "burgundy-deep": "#3D1420",
+                        "burgundy-hover": "#8A3348",
+                        "on-surface": "#211a16",
+                        "surface-bright": "#fff8f5",
+                        "on-primary-container": "#f08ea2",
+                        "surface-tint": "#954457",
+                        "background": "#fff8f5",
+                        "on-tertiary-container": "#b0aa9e",
+                        "on-tertiary-fixed": "#1e1b14",
+                        "on-secondary-container": "#795c28",
+                        "primary-fixed": "#ffd9df",
+                        "secondary": "#765a25",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#534245",
+                        "surface-container-highest": "#ede0d9",
+                        "tertiary-fixed": "#e9e2d5",
+                        "primary-fixed-dim": "#ffb1c0",
+                        "inverse-primary": "#ffb1c0",
+                        "secondary-fixed": "#ffdeaa",
+                        "surface": "#fff8f5",
+                        "ink-muted": "#877A6D"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "stack-sm": "1rem",
+                        "gutter": "28px",
+                        "stack-md": "2rem",
+                        "narrow-width": "720px",
+                        "section-v-lg": "clamp(64px, 9vw, 104px)",
+                        "stack-lg": "4rem",
+                        "max-width": "1080px"
+                    },
+                    fontFamily: {
+                        "label-kicker": ["Work Sans", "sans-serif"],
+                        "headline-md": ["Source Serif 4", "serif"],
+                        "label-eyebrow": ["Work Sans", "sans-serif"],
+                        "headline-lg": ["Source Serif 4", "serif"],
+                        "price-tag": ["Work Sans", "sans-serif"],
+                        "body-md": ["Noto Serif KR", "serif"],
+                        "display-hero-mobile": ["Source Serif 4", "serif"],
+                        "body-lg": ["Noto Serif KR", "serif"],
+                        "display-hero": ["Source Serif 4", "serif"]
+                    },
+                    fontSize: {
+                        "label-kicker": ["0.7rem", { lineHeight: "1", letterSpacing: "0.1em", fontWeight: "400" }],
+                        "headline-md": ["1.5rem", { lineHeight: "1.45", fontWeight: "500" }],
+                        "label-eyebrow": ["0.75rem", { lineHeight: "1", letterSpacing: "0.34em", fontWeight: "600" }],
+                        "headline-lg": ["2.2rem", { lineHeight: "1.4", fontWeight: "600" }],
+                        "price-tag": ["1.1rem", { lineHeight: "1", fontWeight: "500" }],
+                        "body-md": ["1rem", { lineHeight: "1.85", fontWeight: "400" }],
+                        "display-hero-mobile": ["2.8rem", { lineHeight: "1.2", fontWeight: "600" }],
+                        "body-lg": ["1.25rem", { lineHeight: "1.6", fontWeight: "400" }],
+                        "display-hero": ["5.4rem", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .bg-grid-pattern {
+                background-image: 
+                    linear-gradient(to right, var(--line-subtle) 1px, transparent 1px),
+                    linear-gradient(to bottom, var(--line-subtle) 1px, transparent 1px);
+                background-size: 24px 24px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-paper-bright text-ink-primary font-body-md antialiased min-h-screen selection:bg-burgundy-deep selection:text-paper-bright">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-paper-bright/80 dark:bg-burgundy-deep/80 backdrop-blur-md saturate-140">
+<div class="flex justify-between items-center w-full px-gutter max-w-max-width mx-auto h-16"><button aria-label="Menu" class="text-primary dark:text-inverse-primary hover:text-burgundy-hover transition-colors duration-300 flex items-center justify-center p-2"><span class="material-symbols-outlined text-2xl" data-icon="grid_view">grid_view</span></button><div class="flex items-center gap-2"><img alt="Meeple &amp; Bean Logo" class="h-8 w-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0SgLQ6gpohNHbqUWyQ-c1smOE2UPsan8xCvEW2uZDSNk2r9-Yfh4ufTxM_hwSrOlYg4rQhhqfznwbaEOadUi1w96pcjd8vS_WWlgA2mhrdstmCVoPajjVhbcQucvyGIoy7Z3PHIEheF7X3MrA78Qf5ISoRnZ9WjQM0k8xM461e5iZf5h90Zj_R_LXZ3e9TpAHUK8uluTrN2j-HppAKUv210Dtu3hJrxlIyNEzFD_tbvGchTteAzwb"/><span class="font-headline-md text-headline-md font-semibold tracking-tight text-primary dark:text-inverse-primary">Meeple Roasters</span></div><div class="flex items-center"><div class="flex items-center gap-4 mr-4 border-r border-line-subtle pr-4"><button class="text-primary font-bold text-xs tracking-widest uppercase hover:text-burgundy-hover transition-colors">KR</button><span class="text-line-strong">/</span><button class="text-ink-muted font-medium text-xs tracking-widest uppercase hover:text-primary transition-colors">EN</button></div><button aria-label="Menu Action" class="text-ink-secondary dark:text-on-surface-variant font-medium hover:text-burgundy-hover transition-colors duration-300">메뉴</button></div></div>
+</header>
+<main class="pt-24 pb-section-v-lg">
+<!-- Hero Section -->
+<section class="max-w-max-width mx-auto px-gutter mb-section-v-lg">
+<div class="aspect-[3/2] w-full bg-paper-depth relative overflow-hidden flex items-center justify-center border border-line-subtle">
+<img class="absolute inset-0 w-full h-full object-cover opacity-90" data-alt="A wide angle photograph of a boutique board game cafe interior. Warm, inviting lighting, wooden tables set with strategic board games, and an artisanal espresso bar in the background. Rich burgundy and brass accents throughout the space, creating a refined, intellectual atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnlXdxRXeDMKMVvR0Tkm2C1JpLOsYg2Yh7Gxg1-ZQQeM8jGk5_kcNyyJJw40rdv925MCpU53DuAaDF_Xp9_6Cs7Yn7Qr1X-yJqQlJW6IEdBoKwVJW4LzWp5_2w1lf8P8K2xtif_HAdTRNQfMDy_mwrwkq0gys5pNwfOogGo3YP9H8BZ6mu08E-oLZqenOkWGHxR_lJ7WcDhDS3wUWsbAxB2Y-JjNz3cLOhb_zwd1IrM3x2iuauHR5C"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative z-10 text-center px-4 max-w-2xl mx-auto mt-auto mb-12">
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero text-paper-bright mb-4">Master Your Move.</h1>
+<p class="font-body-lg text-body-lg text-paper-depth">Artisanal coffee and curated strategy, served daily.</p>
+</div>
+</div>
+</section>
+<!-- Origin Story Section -->
+<section class="max-w-narrow-width mx-auto px-gutter mb-section-v-lg">
+<div class="grid md:grid-cols-2 gap-stack-lg items-center">
+<div class="aspect-square bg-paper-depth relative overflow-hidden border border-brass-accent/30 p-2">
+<div class="w-full h-full border border-line-subtle relative">
+<img class="absolute inset-0 w-full h-full object-cover filter grayscale sepia-[.2]" data-alt="A close-up, high-quality portrait of an artisanal coffee roaster carefully inspecting coffee beans in a vintage roasting machine. The lighting is dramatic, highlighting the rich textures of the beans and the brass detailing of the equipment. The mood is focused and passionate, embodying heritage craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt59Nk4ZWIF4asOMcfuj6_YUbTBIJ8lc1NtJR6M5IUkPN6fudRcgE7_79V8mlh6myqw_dIQ90xzIC2iQrFQK7rxuRMTNnUvAWaHT-Ty-sf91BOeX50rcpyj3IrEJcg818Vi8Xg2qzSQdqjz0Zv2SPqYi1BuUYa5_bXfHJwgkl_WxzLgzHBFYW6jn09D5tU4bBzjdBRFMDuzdSINn3FoKzB7kFYpvb0-EK_zr-PtqqTSbEaCfiLpEac"/>
+</div>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm tracking-tight">The Roaster's Gambit</h2>
+<p class="mb-4 text-ink-secondary leading-relaxed">
+<span class="font-display-hero-mobile text-primary float-left mr-3 leading-none mt-2">I</span>t began not with a bean, but with a board. Seeking the perfect environment to deliberate over a game of Carcassonne, we realized that exceptional strategy demands exceptional sustenance.
+                    </p>
+<p class="text-ink-secondary leading-relaxed">
+                        Our roasting process is calibrated with the same precision as a well-played tactical move, ensuring every cup fuels your focus.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Curated Games Section -->
+<section class="max-w-max-width mx-auto px-gutter mb-section-v-lg bg-surface-container py-stack-lg border-y border-line-subtle">
+<div class="text-center mb-stack-md">
+<span class="font-label-eyebrow text-label-eyebrow text-brass-accent uppercase tracking-widest block mb-2">The Library</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Curated Strategies</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1 bg-line-strong border border-line-strong">
+<!-- Game Card 1 -->
+<article class="bg-paper-bright p-6 flex flex-col hover:-translate-y-1 transition-transform duration-300 cursor-pointer group">
+<div class="aspect-[4/3] bg-paper-depth mb-4 relative border border-line-subtle overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully lit, top-down product shot of the Carcassonne board game box and a few wooden meeple pieces scattered around it on a textured parchment-like table surface. Warm, inviting, and nostalgic aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJwWDNNRqM83IBiqKaUHvWtenOZQKR5X-8ZF4Q9KQM1oekSd3JN2usPU3rwpFc-C2pR02eAq51Jojbwu-tKFHG75rk2FMNr0f2jJbXBT7xWk9At1cCD__z4zBUt7FFreXe_jrTOLjGRjCrm5csjAbjI_dEbt3c3vSqW7QFSkSwd-yfYqd_nEz_3bZSzSyOVaKcAGy_TYOFxo5mqJPBrgpMAqhrcZqtCWMt3WAh8qifNERnXyRjp1Zy"/>
+<div class="absolute top-2 right-2 bg-burgundy-deep text-paper-bright px-2 py-1 text-xs font-label-kicker flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="music_note">music_note</span> Tavern Acoustic
+                        </div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Carcassonne</h3>
+<p class="font-label-kicker text-label-kicker text-ink-muted mb-4">Tile-placement Classic</p>
+<div class="mt-auto grid grid-cols-3 gap-2 border-t border-line-subtle pt-4 text-center">
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">PLAYERS</span>
+<span class="font-body-md text-body-md text-ink-primary">2-5</span>
+</div>
+<div class="border-x border-line-subtle">
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">TIME</span>
+<span class="font-body-md text-body-md text-ink-primary">35m</span>
+</div>
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">WEIGHT</span>
+<span class="font-body-md text-body-md text-ink-primary">1.9/5</span>
+</div>
+</div>
+</article>
+<!-- Game Card 2 -->
+<article class="bg-paper-bright p-6 flex flex-col hover:-translate-y-1 transition-transform duration-300 cursor-pointer group">
+<div class="aspect-[4/3] bg-paper-depth mb-4 relative border border-line-subtle overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A moody, cinematic shot of the Splendor board game set up on a dark wooden table, focusing on the heavy, gem-like poker chips. Low key lighting highlighting the sparkling colors of the gems against the vintage background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmpRrW99jXPO2tzExoCIf9IkSVRK_PI3UF1jKuHC2DAsHzNDjjcSLRWGK3fVtsrMGLdiv8LTG0D3Nw5m9WMwxA-oY8dclw8ht8CSn0PnFrSHBecN93Kf47xxM71FXmj2yQsb5xmfUKpY5ZPy1VCDQvFWB6vHT3oc--ITIB5Yy6YHi2NPWrzqMB9dcmD-naVHr7R-sPZtejACol7ZuCSrMc8LZk9sxig151IHflTsEgBU9Q9pdzki0A"/>
+<div class="absolute top-2 right-2 bg-burgundy-deep text-paper-bright px-2 py-1 text-xs font-label-kicker flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="music_note">music_note</span> Renaissance Lute
+                        </div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Splendor</h3>
+<p class="font-label-kicker text-label-kicker text-ink-muted mb-4">Engine Building</p>
+<div class="mt-auto grid grid-cols-3 gap-2 border-t border-line-subtle pt-4 text-center">
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">PLAYERS</span>
+<span class="font-body-md text-body-md text-ink-primary">2-4</span>
+</div>
+<div class="border-x border-line-subtle">
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">TIME</span>
+<span class="font-body-md text-body-md text-ink-primary">30m</span>
+</div>
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">WEIGHT</span>
+<span class="font-body-md text-body-md text-ink-primary">1.8/5</span>
+</div>
+</div>
+</article>
+<!-- Game Card 3 -->
+<article class="bg-paper-bright p-6 flex flex-col hover:-translate-y-1 transition-transform duration-300 cursor-pointer group">
+<div class="aspect-[4/3] bg-paper-depth mb-4 relative border border-line-subtle overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A slightly overhead, bright and clean shot of the Ticket to Ride board game board, with small colorful plastic trains placed across map routes. Placed on a light parchment textured surface, evoking a sense of travel and adventure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSa0t4x31Gy32kO8-1u3cSSqUEE07z9uSbcoK8ouK00EhZhlwICP4XOMBwIgIzh9lcKUZjkAzpsTIXlfoeVUSzI2tQlvERfER4VRVK9Ca_EwlxKdE9LXrnOtXUROIN4R80w4i8zmRHZ21aUB0-So1YMlVoXJRqLz_9Osi2lFA01HCW15Ah0CPhgqa8-xUlp1ZaXP9EsVnQ8QPBysxi9t4Q9FbHexZj5KpF0xz9AP9Z1S90xZcBhH3a"/>
+<div class="absolute top-2 right-2 bg-burgundy-deep text-paper-bright px-2 py-1 text-xs font-label-kicker flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="music_note">music_note</span> Gentle Jazz
+                        </div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Ticket to Ride</h3>
+<p class="font-label-kicker text-label-kicker text-ink-muted mb-4">Route Building</p>
+<div class="mt-auto grid grid-cols-3 gap-2 border-t border-line-subtle pt-4 text-center">
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">PLAYERS</span>
+<span class="font-body-md text-body-md text-ink-primary">2-5</span>
+</div>
+<div class="border-x border-line-subtle">
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">TIME</span>
+<span class="font-body-md text-body-md text-ink-primary">45m</span>
+</div>
+<div>
+<span class="block font-label-eyebrow text-label-eyebrow text-brass-accent mb-1">WEIGHT</span>
+<span class="font-body-md text-body-md text-ink-primary">1.8/5</span>
+</div>
+</div>
+</article>
+</div>
+<div class="mt-8 text-center">
+<button class="border border-brass-accent text-primary px-8 py-3 font-label-eyebrow text-label-eyebrow hover:bg-brass-accent/10 transition-colors uppercase tracking-widest">
+                    View Complete Library
+                </button>
+</div>
+</section>
+<!-- Signature Menu Section -->
+<section class="max-w-max-width mx-auto px-gutter">
+<div class="text-center mb-stack-md">
+<span class="font-label-eyebrow text-label-eyebrow text-brass-accent uppercase tracking-widest block mb-2">Artisanal Sweets</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Signature Tiramisu</h2>
+<p class="font-body-md text-body-md text-ink-secondary mt-2 max-w-lg mx-auto">Six delicate variations, crafted to complement our single-origin roasts.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<div class="aspect-square bg-paper-depth p-2 border border-line-subtle relative group">
+<img class="w-full h-full object-cover" data-alt="A macro, mouth-watering shot of a classic espresso tiramisu in a small artisanal ceramic dish, dusted heavily with rich cocoa powder. Soft, natural light illuminating the creamy texture. Placed on a wooden table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9vTG8-h2b3IpqtEtr_M9_5yxK6dJGLTrTmiewuOUTaKmYmVuLnbOrp4fCY21VtvPPRcetCLbKyayrg4GdCAB4KZY_Qx4wY4hfGq06q_lgeiekP9d03qrZw2A7pSW6_2nElksPBss1a74emEH2WCNea_z0yTMCUIlkUQpHJaez6V5U9ga0rtH0kiHRIT6UZsjHRzoXfHjKLOVJvZ5jqmND66yMv-ViKNwWMdbcfdpFKCO9Wj_45sbw"/>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-paper-bright/90 backdrop-blur px-3 py-1 border border-brass-accent/30 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-label-kicker text-label-kicker text-primary">Classic Espresso</span>
+</div>
+</div>
+<div class="aspect-square bg-paper-depth p-2 border border-line-subtle relative group">
+<img class="w-full h-full object-cover" data-alt="A delicate matcha green tea tiramisu square, topped with vibrant green matcha powder and a single small edible flower. Served on a slate plate. Minimalist and elegant presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3CNvwTfVv3efIq-rG-8fi4i35Qhi6c-Vpz1IABvjBzJKrB1IKHpMFtgo4ll5z84nHN4bUbu5UMWU5zeFS4UiTqqOKSYByvEPgzwzsLirf76EFCZ4hVPn3UPg_IY5_Xxc_9W90nSyR3rtVw20Tt9NNPp71hI8qCf4AUkNU_dMhCl7DjW8mSal4-11kXbgu468Y0HWr2Awdu7IAUQfzcDhOQdS2zQQY7fnaK3puZb_N1FXpD_gz8UkR"/>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-paper-bright/90 backdrop-blur px-3 py-1 border border-brass-accent/30 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-label-kicker text-label-kicker text-primary">Matcha</span>
+</div>
+</div>
+<div class="aspect-square bg-paper-depth p-2 border border-line-subtle relative group">
+<img class="w-full h-full object-cover" data-alt="A luscious berry tiramisu, layered with mascarpone and topped with fresh raspberries and a drizzle of fruit compote. Bright, appetizing lighting highlighting the fresh ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmzoi774Dd_KdZgx9LOr15SQ5WaYVlQhnP61ZFF2r1AOSnl07dx3lCIIunbZ65feR8mONrgGIRBfhj9ST5dwq0fS0MwisZj_N-K_mVcwwbGEmdlCTDKjhaJL_DixEQlUKOUEpXdgFOjI2jzXAZJ38xrwsnAVwOOd9rOV4jqSkp3Gp2eug47ZUyWRnUxYXNOXsiDCLRnEjxH2DI1IJdHuK8sZwwJRztdTOvGnwi4fQ5zKiLKAyWCIrw"/>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-paper-bright/90 backdrop-blur px-3 py-1 border border-brass-accent/30 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-label-kicker text-label-kicker text-primary">Wild Berry</span>
+</div>
+</div>
+<div class="aspect-square bg-paper-depth p-2 border border-line-subtle relative group">
+<img class="w-full h-full object-cover" data-alt="A decadent dark chocolate and orange zest tiramisu, topped with chocolate curls and a sliver of candied orange peel. Rich, dark background to contrast the dessert." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU6yWQoX8X7kcxVNsG3Z01KIBr5Lxm6xHsSLTqXaqrl1POLN-NHF76k7_coZSBPmTIqjSYAnQDBXhWSWE5rqCggHkdTjYqDGkRjN_KKN1ulS-CgPRd3lTP_OMUu2zcLvTvty_MLjO-H-hrbJFMUnXLhEk64nCDAVu3FDdBOr7CWDBonZgu3mdYxUVnxEQzKil1NG0RnFYA0DPLiAXqIeFIv6MJt6DYab7_PYfq0chIw81c-p-3JrnA"/>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-paper-bright/90 backdrop-blur px-3 py-1 border border-brass-accent/30 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-label-kicker text-label-kicker text-primary">Choco-Orange</span>
+</div>
+</div>
+<div class="aspect-square bg-paper-depth p-2 border border-line-subtle relative group">
+<img class="w-full h-full object-cover" data-alt="A unique pistachio tiramisu, with crushed green pistachios sprinkled over the top layer of cream. Served in a clear glass cup to show the distinct layers. Elegant, warm lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIB4UoOWgf7gDRpfP2lNm6ShcPHk_GwmZlm0fBXXcJsEEPCTLVMFXFzlra81-O4-twy583fPOMPAwTD1klaEfiNuWXMJonnEa-wDzXdBOggT6cvn7rcWQ0iKRXC3KJ6U0XZj4AKZrgoRUt8r9kG5ov9prMbKfYeTHtOmBdWpM41891ytN76RQ357wE_psz-fXOX6zzmnvXNulP7U0wAVSkta6P12BmIAUBo4G_x26_7YFEFmymri8n"/>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-paper-bright/90 backdrop-blur px-3 py-1 border border-brass-accent/30 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-label-kicker text-label-kicker text-primary">Pistachio</span>
+</div>
+</div>
+<div class="aspect-square bg-paper-depth p-2 border border-line-subtle relative group flex items-center justify-center bg-grid-pattern">
+<div class="text-center">
+<span class="material-symbols-outlined text-4xl text-brass-accent mb-2" data-icon="star">star</span>
+<p class="font-label-eyebrow text-label-eyebrow text-primary uppercase tracking-widest">Seasonal<br/>Special</p>
+</div>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-paper-bright/90 backdrop-blur px-3 py-1 border border-brass-accent/30 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="font-label-kicker text-label-kicker text-primary">Ask Staff</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from JSON -->
+<footer class="w-full py-stack-lg mt-stack-lg bg-paper-depth dark:bg-tertiary-container border-t border-line-subtle flex flex-col items-center text-center px-gutter max-w-max-width mx-auto transition-all duration-300 ease-in-out">
+<div class="font-headline-md text-headline-md text-primary dark:text-inverse-primary mb-4">Meeple Roasters</div>
+<nav class="flex gap-6 mb-6">
+<a class="text-primary dark:text-inverse-primary font-bold hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline" href="#">Home</a>
+<a class="text-ink-muted dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline" href="#">Menu</a>
+<a class="text-ink-muted dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline" href="#">Newsletter</a>
+<a class="text-ink-muted dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-inverse-primary underline-offset-4 hover:underline" href="#">Privacy</a>
+</nav>
+<p class="font-body-md text-body-md text-ink-secondary dark:text-on-tertiary-container">© Meeple Roasters. All Rights Reserved. Inspired by Carcassonne.</p>
+</footer>
+</body></html>

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  /* 등장 효과를 켤지 여기서 먼저 정합니다.
+     본문이 그려지기 전에 결정되어야 깜빡임이 없습니다. */
+  (function(){
+    try{
+      if('IntersectionObserver' in window &&
+         !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+        document.documentElement.className += ' js';
+      }
+    }catch(e){}
+  })();
+</script>
+<title>메뉴판 — 미플 로스터스</title>
+<meta name="description" content="원두·로스팅·산미로 맞춘 시그니처 커피와 티라미수 여섯 가지. 게임에 맞춘 사장님 추천 조합까지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="mark" href="index.html">Meeple Roasters</a>
+    <nav>
+      <ul>
+        <li><a class="link" href="index.html">첫 화면</a></li>
+        <li><a class="link" href="menu.html" aria-current="page">메뉴판</a></li>
+        <li><a class="link" href="subscribe.html">소식받기</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- 페이지 머리 -->
+  <div class="page-head">
+    <div class="wrap rv" data-hero>
+      <h1 class="page-title">Menu</h1>
+      <p class="page-title-ko">메뉴판</p>
+      <p class="page-lede">카페니까, 맛있어야 합니다.<br>커피는 직접 볶고 디저트는 티라미수로 승부합니다.</p>
+      <div class="tiles" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+  </div>
+
+  <!-- 대표 메뉴 3 -->
+  <section class="sig-sec">
+    <div class="wrap rv">
+      <p class="eyebrow">대표 메뉴 셋</p>
+      <h2>이 세 가지로 기억되고 싶습니다.</h2>
+
+      <div class="sig">
+
+        <article class="sig-item">
+          <div>
+            <p class="sig-no">No. 01</p>
+            <h3 class="sig-name">버건디 블렌드<br>시그니처 커피</h3>
+            <span class="sig-price">4,500원</span>
+          </div>
+          <div class="sig-body">
+            <p>원두, 로스팅 정도, 산미. 이 세 가지의 조합으로 완성되는 이 집만의 한 잔입니다. 매장에서 직접 볶는 이유가 이 메뉴에 다 들어 있습니다.</p>
+            <p>문을 열면 카페 전체를 진동하는 커피향이 먼저 손님을 맞습니다. 그 향의 정체가 이 커피입니다.</p>
+            <p class="aside">“여기 커피 진심이네.” 이 말을 들으려고 만든 메뉴입니다.</p>
+          </div>
+        </article>
+
+        <article class="sig-item">
+          <div>
+            <p class="sig-no">No. 02</p>
+            <h3 class="sig-name">티라미수<br>여섯 가지</h3>
+            <span class="sig-price">각 6,500원</span>
+          </div>
+          <div class="sig-body">
+            <p>디저트에 자신 있는 카페가 되고 싶었습니다. 그래서 하나를 골라 깊게 파기로 했습니다. 티라미수를 진심으로, 다양하게 준비합니다.</p>
+            <div class="taste">
+              <div>우유</div>
+              <div class="hero-flavor">흑임자</div>
+              <div>초코</div>
+              <div>말차</div>
+              <div>딸기</div>
+              <div>오레오</div>
+            </div>
+            <p class="taste-note">간판은 흑임자입니다. 처음 드시는 분들 반응이 제일 좋습니다. 여섯 가지 모습은 <a href="#tiramisu">바로 아래</a>에서 보실 수 있습니다.</p>
+          </div>
+        </article>
+
+        <article class="sig-item">
+          <div>
+            <p class="sig-no">No. 03</p>
+            <h3 class="sig-name">포크로 먹는<br>스낵</h3>
+            <span class="sig-price soon">준비 중</span>
+          </div>
+          <div class="sig-body">
+            <p>카드를 계속 만지는 자리에 손에 묻는 음식은 맞지 않습니다. 접시에 담아 포크로 드실 수 있는 스낵으로 준비하고 있습니다.</p>
+            <p>감자튀김을 비롯해 몇 가지를 맞춰 보는 중이에요. 자리에 어울리는 맛이 나오면 가장 먼저 알려드리겠습니다.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 티라미수 여섯 가지 -->
+  <section class="gallery-sec" id="tiramisu">
+    <div class="wrap rv">
+      <p class="eyebrow">Artisanal Sweets</p>
+      <h2>티라미수 여섯 가지.</h2>
+      <p class="lede">직접 볶은 원두와 함께 드시라고 맞춘 여섯 가지입니다. 간판은 흑임자예요.</p>
+
+      <div class="gallery">
+        <div class="gal">
+          <img class="art" src="img/tiramisu-milk.png" alt="우유 티라미수" width="1024" height="1024" loading="lazy">
+          <p class="gal-name">우유</p>
+        </div>
+        <div class="gal gal-sign">
+          <span class="gal-tag">간판</span>
+          <img class="art" src="img/tiramisu-sesame.png" alt="흑임자 티라미수" width="1024" height="1024" loading="lazy">
+          <p class="gal-name">흑임자</p>
+        </div>
+        <div class="gal">
+          <img class="art" src="img/tiramisu-choco.png" alt="초코 티라미수" width="1024" height="1024" loading="lazy">
+          <p class="gal-name">초코</p>
+        </div>
+        <div class="gal">
+          <img class="art" src="img/tiramisu-matcha.png" alt="말차 티라미수" width="1024" height="1024" loading="lazy">
+          <p class="gal-name">말차</p>
+        </div>
+        <div class="gal">
+          <img class="art" src="img/tiramisu-berry.png" alt="딸기 티라미수" width="1024" height="1024" loading="lazy">
+          <p class="gal-name">딸기</p>
+        </div>
+        <div class="gal">
+          <img class="art" src="img/tiramisu-oreo.png" alt="오레오 티라미수" width="1024" height="1024" loading="lazy">
+          <p class="gal-name">오레오</p>
+        </div>
+      </div>
+
+      <p class="art-note">이미지는 아직 실제 제품을 촬영한 사진이 아닙니다. 여섯 가지를 같은 각도·같은 조명으로 촬영해 교체할 예정입니다.</p>
+    </div>
+  </section>
+
+  <!-- 그 외 메뉴 가격표 -->
+  <section class="list-sec">
+    <div class="wrap narrow rv">
+      <p class="eyebrow">그 외 메뉴</p>
+      <h2>그 외 메뉴도<br>같은 기준으로.</h2>
+
+      <ul class="pricelist">
+        <li>
+          <span class="nm">아메리카노</span>
+          <span class="memo">시그니처와 같은 원두, 산미 낮은 쪽으로</span>
+          <span class="dots" aria-hidden="true"></span>
+          <span class="pr">4,000원</span>
+        </li>
+        <li>
+          <span class="nm">카페 라떼</span>
+          <span class="dots" aria-hidden="true"></span>
+          <span class="pr">5,000원</span>
+        </li>
+        <li>
+          <span class="nm">흑임자 라떼</span>
+          <span class="memo">흑임자 티라미수와 같은 라인</span>
+          <span class="dots" aria-hidden="true"></span>
+          <span class="pr">5,500원</span>
+        </li>
+        <li>
+          <span class="nm">청포도 에이드</span>
+          <span class="memo">커피를 못 드시는 분께</span>
+          <span class="dots" aria-hidden="true"></span>
+          <span class="pr">5,500원</span>
+        </li>
+        <li>
+          <span class="nm">바스크 치즈케이크</span>
+          <span class="memo">포크로 먹는 케이크류</span>
+          <span class="dots" aria-hidden="true"></span>
+          <span class="pr">6,000원</span>
+        </li>
+      </ul>
+
+      <div class="fee">
+        <span class="lb">이용료<small>게임은 전부 무제한으로 즐기실 수 있습니다</small></span>
+        <span class="vl">1인 시간당 4,000원</span>
+      </div>
+
+      <p class="menu-rule"><b>핑거푸드는 내지 않습니다.</b> 카드와 말을 만지는 손이 깨끗하도록, 모든 간식은 케이크류이거나 포크로 드실 수 있는 형태로만 나갑니다.</p>
+    </div>
+  </section>
+
+  <!-- 사장님 추천 조합 -->
+  <section class="pair">
+    <div class="wrap rv">
+      <p class="eyebrow">사장님 추천 조합</p>
+      <h2>이 게임엔 이걸 드셔보세요.</h2>
+      <p class="lede">게임마다 BGM을 다르게 깔듯, 어울리는 잔과 접시도 따로 있습니다. 고민되시면 이대로 시켜보세요.</p>
+
+      <div class="pair-grid">
+
+        <article class="pair-card">
+          <p class="g">자메이카</p>
+          <dl>
+            <div><dt>마실 것</dt><dd>버건디 블렌드</dd></div>
+            <div><dt>먹을 것</dt><dd>오레오 티라미수</dd></div>
+          </dl>
+          <p class="why">캐리비안의 해적이 흐르는 동안엔 진한 쪽이 맞습니다.</p>
+        </article>
+
+        <article class="pair-card">
+          <p class="g">패치워크</p>
+          <dl>
+            <div><dt>마실 것</dt><dd>흑임자 라떼</dd></div>
+            <div><dt>먹을 것</dt><dd>흑임자 티라미수</dd></div>
+          </dl>
+          <p class="why">조용한 2인 게임에는 같은 결로 맞춘 조합이 어울립니다.</p>
+        </article>
+
+        <article class="pair-card">
+          <p class="g">자이푸르</p>
+          <dl>
+            <div><dt>마실 것</dt><dd>아메리카노</dd></div>
+            <div><dt>먹을 것</dt><dd>말차 티라미수</dd></div>
+          </dl>
+          <p class="why">짧고 빠르게 끝나는 판이라 가볍게 가는 편이 낫습니다.</p>
+        </article>
+
+        <article class="pair-card">
+          <p class="g">워터게이트</p>
+          <dl>
+            <div><dt>마실 것</dt><dd>버건디 블렌드</dd></div>
+            <div><dt>먹을 것</dt><dd>바스크 치즈케이크</dd></div>
+          </dl>
+          <p class="why">머리 쓰는 판일수록 단 게 필요합니다.</p>
+        </article>
+
+        <article class="pair-card">
+          <p class="g">텔레스트레이션</p>
+          <dl>
+            <div><dt>마실 것</dt><dd>청포도 에이드</dd></div>
+            <div><dt>먹을 것</dt><dd>딸기 티라미수</dd></div>
+          </dl>
+          <p class="why">여럿이 웃는 자리엔 시원한 쪽이 맞습니다.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 첫 화면으로 -->
+  <section class="back-sec">
+    <div class="wrap narrow rv">
+      <div class="tiles" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p>메뉴는 여기까지입니다.<br>새 티라미수가 나오면 조용히 알려드릴게요.</p>
+      <div class="btn-row">
+        <a class="btn" href="index.html">← 첫 화면으로</a>
+        <a class="btn" href="subscribe.html">소식받기 →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="tiles" aria-hidden="true"><i></i><i></i><i></i></div>
+    <a class="mark" href="index.html">Meeple Roasters</a>
+    <nav class="foot-nav" aria-label="아래 메뉴">
+      <a href="index.html">첫 화면</a>
+      <a href="menu.html" aria-current="page">메뉴판</a>
+      <a href="subscribe.html">소식받기</a>
+    </nav>
+    <p class="fine">© 2026 미플 로스터스 Meeple Roasters. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

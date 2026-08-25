@@ -1,0 +1,17 @@
+# ── 압축 아카이브 ──
+# 같은 내용이 폴더로 풀려 있어 Git에는 넣지 않습니다.
+# (zip은 델타 압축이 안 돼 저장소만 무거워집니다)
+# 굳이 버전 관리가 필요하면 아래 줄을 지우고 다시 add 하세요.
+*.zip
+
+# ── Windows 탐색기 잡파일 ──
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ── 편집기 ──
+.vscode/
+.idea/
+*.swp
+*~
