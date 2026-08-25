@@ -193,7 +193,7 @@
 
 ### 연락처
 
-- 전화: 02-322-1216
+- 전화: 051-8799-8746
 - 카카오톡 채널: @meepleroasters
 - 이메일: hello@meepleroasters.kr
 
